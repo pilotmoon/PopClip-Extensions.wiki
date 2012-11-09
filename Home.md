@@ -1,1 +1,4 @@
-Welcome to the PopClip-Extensions wiki!
+Here are some ideas for extensions:
+
+* Base64 encoding and decoding
+* URL encoding and decoding
